@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Form Example</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form action="submit.html" method="post">
+        
+        <!-- Text Field -->
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname" name="firstname" required>
+        <br><br>
+
+        <!-- Text Field -->
+        <label for="lname">Last Name:</label>
+        <input type="text" id="lname" name="lastname" required>
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br><br>
+
+        <!-- Password -->
+        <label for="pwd">Password:</label>
+        <input type="password" id="pwd" name="password">
+        <br><br>
+
+        <!-- Radio Buttons -->
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="male"> Male
+        <input type="radio" id="female" name="gender" value="female"> Female
+        <br><br>
+
+        <!-- Checkbox -->
+        <label>Skills:</label><br>
+        <input type="checkbox" name="skill" value="Java"> Java
+        <input type="checkbox" name="skill" value="HTML"> HTML
+        <input type="checkbox" name="skill" value="CSS"> CSS
+        <br><br>
+
+        <!-- Dropdown -->
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+        </select>
+        <br><br>
+
+        <!-- Textarea -->
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="40"></textarea>
+        <br><br>
+
+        <!-- Buttons -->
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+</body>
+</html>
